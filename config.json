@@ -1,0 +1,334 @@
+{
+  "install_list_vm_ids": [],
+  "vm_cache": {
+    "-TestVM": {
+      "timestamp": "2026-02-12T18:27:16.349942",
+      "vms": [
+        {
+          "vmid": 448,
+          "name": "test-a18-server",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 559,
+          "name": "test-almalinux-10",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 560,
+          "name": "test-almalinux-9.6",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 387,
+          "name": "test-alt-10.1",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 390,
+          "name": "test-alt-10.2",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 316,
+          "name": "test-alt-10.4",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 492,
+          "name": "test-alt-10.4K-2",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 493,
+          "name": "test-alt-11K",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 385,
+          "name": "test-alt-9.1",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 415,
+          "name": "test-alteros-9.5.6",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 394,
+          "name": "test-astra-1.7.7",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 532,
+          "name": "test-astra-1.8.1",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 533,
+          "name": "test-astra-1.8.2",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 450,
+          "name": "test-astra-1.8.3",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 451,
+          "name": "test-astra-server-fstek-1.8.2",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 555,
+          "name": "test-centos-10",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 424,
+          "name": "test-centos-9",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 558,
+          "name": "test-debian-12.9",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 192,
+          "name": "test-fedora-39",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 413,
+          "name": "test-fedora-40",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 427,
+          "name": "test-fedora-42",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 412,
+          "name": "test-msvsphere-10",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 411,
+          "name": "test-msvsphere-9.6",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 359,
+          "name": "test-osnova-3.0.3",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 531,
+          "name": "test-redos-7.3.2",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 538,
+          "name": "test-redos-7.3.4",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 537,
+          "name": "test-redos-7.3.6",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 536,
+          "name": "test-redos-8",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 352,
+          "name": "test-redos-8-server",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 133,
+          "name": "test-rosa-12.5.1",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 163,
+          "name": "test-ubuntu-22.04",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 111,
+          "name": "test-ubuntu-24.04",
+          "node": "proxmox-qa",
+          "status": "running",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 421,
+          "name": "test-uncom-2.5.1",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 246,
+          "name": "test-windows-7-x64",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 371,
+          "name": "test-windows-server-2016",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        },
+        {
+          "vmid": 360,
+          "name": "test-windows-server-2019",
+          "node": "proxmox-qa",
+          "status": "stopped",
+          "pool": "-TestVM",
+          "selected": false,
+          "ip_addresses": null
+        }
+      ]
+    }
+  }
+}

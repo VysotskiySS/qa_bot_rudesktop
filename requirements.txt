@@ -1,0 +1,7 @@
+python-dotenv
+urllib3
+aiohttp
+requests
+python-telegram-bot~=22.1
+pytz~=2025.2
+APScheduler~=3.11.0
